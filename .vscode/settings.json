@@ -1,0 +1,20 @@
+{
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "dpg-dcr21svlk1mc73fvm1i0-a.singapore-postgres.render.com",
+            "port": 5432,
+            "askForPassword": true,
+            "driver": "PostgreSQL",
+            "name": "Render PostgreSQL",
+            "database": "clio_multi_agent",
+            "username": "clio_multi_agent_user"
+        }
+    ]
+}
