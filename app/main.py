@@ -1,4 +1,5 @@
 """FastAPI API: real cloud services, durable conversation, isolated Pinecone memory."""
+from app.config import settings
 import uuid, json, logging
 from pathlib import Path
 import langfuse
@@ -8,7 +9,6 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from pydantic import BaseModel, Field
-from app.config import settings
 from app.db import init, connect, message, event, policies, history, save_fact, facts
 from app.guardrails import validate
 from app.facts import extract_facts
