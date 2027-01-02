@@ -21,7 +21,7 @@ def get_rails():
     from langchain_aws import ChatBedrock
     from nemoguardrails import LLMRails, RailsConfig
     from app.aws_client import bedrock_runtime_client
-    cfg = RailsConfig.from_path(str(Path(__file__).resolve().parents[2] / 'rails'))
+    cfg = RailsConfig.from_path(str(Path(__file__).resolve().parents[1] / 'rails'))
     llm = ChatBedrock(client=bedrock_runtime_client(), model_id=settings.bedrock_chat_model,
                      region_name=settings.aws_region, model_kwargs={'temperature': 0})
     return LLMRails(cfg, llm=llm)
